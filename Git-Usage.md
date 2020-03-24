@@ -1,5 +1,7 @@
 **git** allows backing up, distributing, and merging programming source code file sets.
 
+Note: please use https://github.com/summitps-denali/202003_phaser.git instead of the older repo which may still be in the documentation below.
+
 Before **git** can be used, a file directory need to be setup with at least one repository configuration.  Typically that needs to be done only once.  After that users will create custom labels for the set of all the files that their project needs to work, which **git** calls a branch.
 
 A branch is made before changing and files.  After that any file can be edited and the original file state is preserved by the last branch time the branch updated.  When the new file edits are stable, the user can get a list of all the file changes, add them to a list of updates to make to the branch, then commit the updates to the branch.  Once file changes have been committed to a branch, a new session of file changes can be started without disturbing the last file set (like a game save point).
